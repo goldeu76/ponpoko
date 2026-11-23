@@ -7,7 +7,7 @@
 ![C#](https://img.shields.io/badge/C%23-.NET_Standard_2.1-239120?style=flat-square&logo=csharp)
 ![Render](https://img.shields.io/badge/render-2D_Built--in-informational?style=flat-square)
 ![Status](https://img.shields.io/badge/status-completed-success?style=flat-square)
-![Dev](https://img.shields.io/badge/solo_dev-약_5주-blue?style=flat-square)
+![Dev](https://img.shields.io/badge/solo_dev-약_3달-blue?style=flat-square)
 
 ---
 
