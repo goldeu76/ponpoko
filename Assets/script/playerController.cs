@@ -183,7 +183,7 @@ public class playerController : MonoBehaviour
         // (3)transform.position - transform.up * 0.3f : 내 위치에서 아래쪽으로 0.3 유닛 (transform.up 은 내 위쪽방향 벡터, 벡터 시트 11번 참고)
         // (4)주의 : transform.position(피벗) 에서 쏘기 때문에 피벗이 발바닥이 아니면 0.3 이 짧거나 길 수 있다
         // ==============================================================
-        bool hitGround = Physics2D.Linecast(transform.position, transform.position - (transform.up * 0.3f), groundLayer);
+        bool hitGround = Physics2D.Linecast(transform.position, transform.position - (transform.up * 0.5f), groundLayer);
 
         if (isJumping)
         {
@@ -673,7 +673,8 @@ public class playerController : MonoBehaviour
         float dirX = 0f;
         if (Mathf.Abs(axisH) > 0.1f)
         {
-            dirX = Mathf.Sign(axisH);
+            //dirX = Mathf.Sign(axisH);
+            dirX = axisH;
             if (dirX > 0f)
             {
                 transform.localScale = new Vector2(-1, 1);
@@ -1086,6 +1087,7 @@ public class playerController : MonoBehaviour
         {
             gameManager.Instance.ResetAllData();                    // 게임오버 : 데이터 초기화 후 시작씬("basic")으로
             StartCoroutine(LoadSceneRoutine("basic", waitTime));
+            //StartCoroutine(LoadSceneRoutine(SceneManager.GetActiveScene().name, waitTime));
         }
         else
         {
